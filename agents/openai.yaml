@@ -1,0 +1,4 @@
+interface:
+  display_name: "年终相册 · Daybreak"
+  short_description: "用全部照片自动剪年度电影，手写片头和跨年片尾，附逐张出镜时间"
+  default_prompt: "用 $year-in-photos 把我指定文件夹里的所有照片剪成一支有温度、跟着鼓点走的年度电影预告片。"
